@@ -437,7 +437,7 @@ const paletteItems = [
   { label: 'Education & certifications', hint: 'section', run: go('education') },
   { label: 'Contact', hint: 'section', run: go('contact') },
   { label: 'Copy email address', hint: 'action', run: copyEmail },
-  { label: 'Download resume', hint: 'action', run: () => { const a = document.createElement('a'); a.href = 'Santhoshi_CV.pdf'; a.download = ''; a.click(); } },
+  { label: 'Download resume', hint: 'action', run: () => { const a = document.createElement('a'); a.href = 'Santhoshi_Kuppa_Srinivasan_Resume.pdf'; a.download = ''; a.click(); } },
   { label: 'Toggle dark mode', hint: 'action', run: toggleTheme },
   { label: 'Open LinkedIn', hint: 'link', run: () => window.open('https://www.linkedin.com/in/santhoshi-k-s/', '_blank', 'noopener') },
   { label: 'Try Job Pilot', hint: 'link', run: () => window.open('https://job-pilot-gchl.onrender.com', '_blank', 'noopener') }
